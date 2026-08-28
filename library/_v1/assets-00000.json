@@ -1,0 +1,53 @@
+{
+  "asset_count": 2,
+  "file_count": 2,
+  "assets": [
+    {
+      "name": "Nylon bolt",
+      "id_type": "OBJECT",
+      "files": [
+        "Nylon Bolt.blend"
+      ],
+      "bl_versions": {
+        "min": "5.0"
+      },
+      "thumbnail": {
+        "url": "Nylon%20Bolt_thumbnails/Object/nylon-bolt.webp",
+        "hash": "SHA256:158b60e99a3d8a7ea886be10b6711b36de2accaf5262c2a423a4896e36735363"
+      },
+      "meta": {
+        "catalog_id": "9a6d4173-a3ea-4c5a-bc8e-c8e3b417a395"
+      }
+    },
+    {
+      "name": "Shoulder Bolt",
+      "id_type": "OBJECT",
+      "files": [
+        "Shoulder Bolt.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Shoulder%20Bolt_thumbnails/Object/shoulder-bolt.webp",
+        "hash": "SHA256:7ef09c956678b58812cb9da2d8a675f82a064411e82713a3f5c68bb088004250"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "Nylon Bolt.blend",
+      "size_in_bytes": 1367955,
+      "hash": "SHA256:90154dec69c7a102e287911d352842d5addf554ea263354ecbf009fe2e2761bb",
+      "blender_version": "5.0.118",
+      "url": "Nylon%20Bolt.blend"
+    },
+    {
+      "path": "Shoulder Bolt.blend",
+      "size_in_bytes": 330782,
+      "hash": "SHA256:a130a10a90542b6e8a1d79d3440feb64359f509cc77a33b10b0e75588a6ddb38",
+      "blender_version": "5.2.42",
+      "url": "Shoulder%20Bolt.blend"
+    }
+  ]
+}

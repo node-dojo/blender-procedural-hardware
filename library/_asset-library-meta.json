@@ -1,0 +1,13 @@
+{
+  "api_versions": {
+    "v1": {
+      "url": "_v1/asset-index.json",
+      "hash": "SHA256:3f15388a5222ec2bb9cd99cd03fcb586f993ad976ef57e8ebecfe352bfca604f"
+    }
+  },
+  "name": "Blender Procedural Hardware",
+  "contact": {
+    "name": "node-dojo",
+    "url": "https://github.com/node-dojo/blender-procedural-hardware"
+  }
+}
